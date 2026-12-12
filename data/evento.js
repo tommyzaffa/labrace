@@ -6,5 +6,5 @@ LB.evento = {
   "v": 1795212996,
   "link": "https://pnssm.pro/3mslq5n",
   "title": "CENA RUMENA — Domenica 29 Novembre, CHF 55",
-  "updated": "2026-11-30T20:55:54.274Z"
+  "updated": "2026-12-12T12:42:56.381Z"
 };
